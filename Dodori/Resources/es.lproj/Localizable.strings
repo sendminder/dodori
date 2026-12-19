@@ -1,0 +1,159 @@
+/* General and settings */
+"appName" = "Dodori";
+"settings" = "Ajustes";
+"language" = "Idioma de la app";
+"systemLanguage" = "Idioma del sistema";
+"languageHint" = "El idioma cambia al instante.";
+"playback" = "Reproducción";
+"resumePosition" = "Recordar la posición al abrir la app";
+"autoPlay" = "Reproducir al añadir música a la biblioteca vacía";
+"seekInterval" = "Intervalo de salto";
+"seconds" = "%@ segundos";
+"close" = "Cerrar";
+"cancel" = "Cancelar";
+"create" = "Crear";
+"rename" = "Renombrar";
+"delete" = "Eliminar";
+"remove" = "Quitar";
+"add" = "Añadir";
+
+/* Library and search */
+"library" = "Biblioteca";
+"allMusic" = "Toda la música";
+"favorites" = "Favoritos";
+"playlists" = "Listas de reproducción";
+"newPlaylist" = "Nueva lista";
+"search" = "Buscar";
+"clearSearch" = "Borrar búsqueda";
+"searchResults" = "Resultados · %@";
+"noResults" = "Sin resultados";
+"searchHint" = "Busca por título, artista o álbum.";
+"emptyFavorites" = "Guarda tus canciones favoritas";
+"favoritesHint" = "Haz clic en el corazón de una canción para añadirla aquí.";
+"showAll" = "Ver toda la música";
+"dropMusic" = "Suelta tu música aquí";
+"dropMusicHint" = "Arrastra archivos de audio o carpetas, o selecciónalos en tu Mac.";
+"emptyPlaylist" = "Añade canciones a esta lista";
+"playlistHint" = "Suelta archivos aquí o arrastra canciones de la biblioteca a esta lista.";
+"addMusic" = "Añadir música";
+"oneSong" = "%@ canción";
+"manySongs" = "%@ canciones";
+"durationHM" = "%@ h %@ min";
+"durationMS" = "%@ min %@ s";
+"durationS" = "%@ s";
+
+/* Songs and playlists */
+"title" = "Título";
+"artist" = "Artista";
+"album" = "Álbum";
+"unknownArtist" = "Artista desconocido";
+"songMenu" = "Opciones de la canción";
+"managePlaylist" = "Gestionar lista";
+"addToPlaylist" = "Añadir a una lista";
+"addFavorite" = "Añadir a Favoritos";
+"removeFavorite" = "Quitar de Favoritos";
+"moveTop" = "Mover al principio";
+"moveBottom" = "Mover al final";
+"showInFinder" = "Mostrar en el Finder";
+"relinkFile" = "Volver a vincular archivo";
+"removeFromLibrary" = "Quitar de la biblioteca";
+"removeFromPlaylist" = "Quitar de la lista";
+"renamePlaylist" = "Renombrar lista";
+"deletePlaylist" = "Eliminar lista";
+"playlistName" = "Nombre de la lista";
+"nameTaken" = "Ya hay una lista con este nombre.";
+"confirmDelete" = "¿Eliminar esta lista?";
+"deleteDetails" = "Solo se eliminará «%@». Se conservarán la biblioteca y los archivos originales.";
+"confirmRemove" = "¿Quitar %@ de la biblioteca?";
+"removeDetails" = "La selección también se quitará de Favoritos y de todas las listas. Los archivos se conservarán en el Mac.";
+
+/* Playback */
+"play" = "Reproducir";
+"pause" = "Pausar";
+"playList" = "Reproducir lista";
+"previous" = "Canción anterior";
+"next" = "Canción siguiente";
+"shuffle" = "Aleatorio";
+"repeatMenu" = "Repetir";
+"cycleRepeat" = "Cambiar modo de repetición";
+"repeatOff" = "No repetir";
+"repeatAll" = "Repetir todo";
+"repeatOne" = "Repetir una";
+"loop" = "Bucle A–B";
+"markA" = "Fijar inicio A";
+"markB" = "Fijar final B";
+"clearLoop" = "Quitar bucle A–B";
+"showCurrent" = "Mostrar canción actual";
+"noSong" = "Sin reproducción";
+"position" = "Posición de reproducción";
+"volume" = "Volumen";
+"mute" = "Silenciar";
+"unmute" = "Activar sonido";
+
+/* Shortcuts */
+"shortcuts" = "Atajos";
+"keyboardShortcuts" = "Atajos de teclado";
+"addFileOrFolder" = "Añadir archivos o carpetas";
+"playSelection" = "Reproducir selección";
+"removeSelection" = "Quitar de la lista";
+"playPause" = "Reproducir / Pausar";
+"previousNext" = "Canción anterior / siguiente";
+"seekShortcut" = "Retroceder / avanzar %@";
+"adjustVolume" = "Ajustar volumen";
+"repeatShortcut" = "No repetir → Todas → Una";
+"loopShortcut" = "Inicio / fin del bucle";
+"waveformShortcut" = "Seleccionar bucle en la onda";
+"shiftDrag" = "⇧ Arrastrar";
+
+/* Import, status and error messages */
+"libraryBackup" = "No se pudo leer la biblioteca. Se guardó una copia de seguridad.";
+"saveDisabled" = "No se pudo leer la biblioteca. No se guardarán cambios en esta sesión.";
+"saveFailed" = "No se pudo guardar la biblioteca. %@";
+"addedTo" = "Se añadió música a «%2$@» · %1$@";
+"alreadyAdded" = "Ya está en esta lista.";
+"chooseFiles" = "Selecciona archivos de audio o carpetas.";
+"scanning" = "Buscando archivos de audio…";
+"importing" = "Añadiendo música  %@ / %@";
+"stopImport" = "Detener importación";
+"partialImport" = "Se añadió música · %@ · Archivos ilegibles: %@";
+"noFiles" = "No hay archivos de audio compatibles.";
+"imported" = "Importación completada · %@";
+"dropFailed" = "No se puede leer la ubicación del archivo.";
+"locateFile" = "Localiza el archivo de «%@».";
+"relink" = "Vincular";
+"unreadableFile" = "No se puede leer este archivo.";
+"linkedElsewhere" = "Otra canción ya utiliza este archivo.";
+"relinked" = "Archivo vinculado de nuevo.";
+
+/* Playback messages */
+"deviceChanged" = "Se ha pausado la reproducción al cambiar la salida de audio.";
+"noDevice" = "No hay salida de audio disponible.";
+"cantPlay" = "No se puede leer «%@». Vuelve a vincular el archivo en el menú de la canción.";
+"audioFailed" = "No se pudo iniciar la reproducción. Comprueba la salida de audio.";
+"invalidA" = "Fija A al menos 0,1 segundos antes del final.";
+"pointA" = "A  %@  ·  Pulsa B al final del bucle.";
+"invalidB" = "Fija B al menos 0,1 segundos después de A.";
+
+/* Equalizer */
+"equalizer" = "Ecualizador";
+"eqTitle" = "Ecualizador de 12 bandas";
+"eqEnable" = "Activar ecualizador";
+"eqPreamp" = "Preamplificador";
+"eqPreset" = "Preajuste";
+"eqCustom" = "Personalizado";
+"eqFlat" = "Plano";
+"eqBass" = "Realzar graves";
+"eqTreble" = "Realzar agudos";
+"eqVoice" = "Voces";
+"eqRock" = "Rock";
+"eqAcoustic" = "Acústico";
+"eqNight" = "Nocturno";
+"eqReset" = "Restablecer";
+"eqHint" = "⇧ y arrastre para ajustar varias bandas · Doble clic para restablecer una banda";
+"eqSave" = "Guardar preajuste";
+"eqName" = "Nombre del preajuste";
+"eqNameTaken" = "Ya hay un preajuste con ese nombre.";
+"eqDelete" = "Eliminar preajuste";
+"eqDeleteDetail" = "¿Eliminar «%@»? El sonido actual no cambiará.";
+"eqSaved" = "Mis preajustes";
+"save" = "Guardar";

@@ -1,0 +1,159 @@
+/* General and settings */
+"appName" = "Dodori";
+"settings" = "設定";
+"language" = "アプリの言語";
+"systemLanguage" = "システム設定に従う";
+"languageHint" = "言語の変更はすぐに反映されます。";
+"playback" = "再生";
+"resumePosition" = "次回の起動時に再生位置を復元";
+"autoPlay" = "空のライブラリに追加したら自動再生";
+"seekInterval" = "スキップ間隔";
+"seconds" = "%@秒";
+"close" = "閉じる";
+"cancel" = "キャンセル";
+"create" = "作成";
+"rename" = "名前を変更";
+"delete" = "削除";
+"remove" = "取り除く";
+"add" = "追加";
+
+/* Library and search */
+"library" = "ライブラリ";
+"allMusic" = "すべての曲";
+"favorites" = "お気に入り";
+"playlists" = "プレイリスト";
+"newPlaylist" = "新規プレイリスト";
+"search" = "検索";
+"clearSearch" = "検索をクリア";
+"searchResults" = "検索結果 · %@";
+"noResults" = "検索結果がありません";
+"searchHint" = "曲名、アーティスト名、アルバム名で検索できます。";
+"emptyFavorites" = "お気に入りの曲を集めましょう";
+"favoritesHint" = "曲の横のハートをクリックすると、ここに追加されます。";
+"showAll" = "すべての曲を表示";
+"dropMusic" = "ここに音楽をドロップ";
+"dropMusicHint" = "音楽ファイルやフォルダをドラッグするか、Macから選択してください。";
+"emptyPlaylist" = "プレイリストに曲を追加";
+"playlistHint" = "ファイルをここにドロップするか、ライブラリからこのリストに曲をドラッグします。";
+"addMusic" = "音楽を追加";
+"oneSong" = "%@曲";
+"manySongs" = "%@曲";
+"durationHM" = "%@時間%@分";
+"durationMS" = "%@分%@秒";
+"durationS" = "%@秒";
+
+/* Songs and playlists */
+"title" = "タイトル";
+"artist" = "アーティスト";
+"album" = "アルバム";
+"unknownArtist" = "不明なアーティスト";
+"songMenu" = "曲のオプション";
+"managePlaylist" = "プレイリストを管理";
+"addToPlaylist" = "プレイリストに追加";
+"addFavorite" = "お気に入りに追加";
+"removeFavorite" = "お気に入りから削除";
+"moveTop" = "先頭に移動";
+"moveBottom" = "末尾に移動";
+"showInFinder" = "Finderに表示";
+"relinkFile" = "ファイルを再指定";
+"removeFromLibrary" = "ライブラリから削除";
+"removeFromPlaylist" = "プレイリストから削除";
+"renamePlaylist" = "プレイリスト名を変更";
+"deletePlaylist" = "プレイリストを削除";
+"playlistName" = "プレイリスト名";
+"nameTaken" = "同じ名前のプレイリストがあります。";
+"confirmDelete" = "プレイリストを削除しますか？";
+"deleteDetails" = "「%@」のみを削除します。ライブラリと元のファイルはそのまま残ります。";
+"confirmRemove" = "ライブラリから%@を削除しますか？";
+"removeDetails" = "お気に入りとすべてのプレイリストからも削除されます。元のファイルはMacに残ります。";
+
+/* Playback */
+"play" = "再生";
+"pause" = "一時停止";
+"playList" = "リストを再生";
+"previous" = "前の曲";
+"next" = "次の曲";
+"shuffle" = "シャッフル";
+"repeatMenu" = "リピート";
+"cycleRepeat" = "リピートモードを切り替え";
+"repeatOff" = "リピートなし";
+"repeatAll" = "すべてリピート";
+"repeatOne" = "1曲リピート";
+"loop" = "A–Bリピート";
+"markA" = "開始点Aを設定";
+"markB" = "終了点Bを設定";
+"clearLoop" = "A–Bリピートを解除";
+"showCurrent" = "再生中の曲を表示";
+"noSong" = "再生中の曲なし";
+"position" = "再生位置";
+"volume" = "音量";
+"mute" = "消音";
+"unmute" = "消音を解除";
+
+/* Shortcuts */
+"shortcuts" = "ショートカット";
+"keyboardShortcuts" = "キーボードショートカット";
+"addFileOrFolder" = "ファイルやフォルダを追加";
+"playSelection" = "選択した曲を再生";
+"removeSelection" = "リストから削除";
+"playPause" = "再生 / 一時停止";
+"previousNext" = "前の曲 / 次の曲";
+"seekShortcut" = "%@戻る / 進む";
+"adjustVolume" = "音量を調整";
+"repeatShortcut" = "リピートなし → 全曲 → 1曲";
+"loopShortcut" = "区間の開始点 / 終了点";
+"waveformShortcut" = "波形で区間を選択";
+"shiftDrag" = "⇧ ドラッグ";
+
+/* Import, status and error messages */
+"libraryBackup" = "ライブラリを読み込めなかったため、バックアップを保存しました。";
+"saveDisabled" = "ライブラリを読み込めません。今回は変更を保存できません。";
+"saveFailed" = "ライブラリを保存できません。%@";
+"addedTo" = "「%2$@」に%1$@を追加しました。";
+"alreadyAdded" = "すでにリストに含まれています。";
+"chooseFiles" = "音楽ファイルやフォルダを選択してください。";
+"scanning" = "音楽ファイルを検索中…";
+"importing" = "音楽を追加中  %@ / %@";
+"stopImport" = "読み込みを中止";
+"partialImport" = "%@を追加 · 読み込めないファイル %@件";
+"noFiles" = "対応する音楽ファイルが見つかりません。";
+"imported" = "%@を追加しました。";
+"dropFailed" = "ファイルの場所を読み取れません。";
+"locateFile" = "「%@」のファイルを選択してください。";
+"relink" = "再指定";
+"unreadableFile" = "このファイルを読み込めません。";
+"linkedElsewhere" = "このファイルは別の曲に使用されています。";
+"relinked" = "音楽ファイルを再指定しました。";
+
+/* Playback messages */
+"deviceChanged" = "出力装置が変更されたため、再生を一時停止しました。";
+"noDevice" = "オーディオ出力装置を使用できません。";
+"cantPlay" = "「%@」を読み込めません。曲のメニューでファイルを再指定してください。";
+"audioFailed" = "再生を開始できません。出力装置を確認してください。";
+"invalidA" = "曲の終了の0.1秒以上前にAを設定してください。";
+"pointA" = "A  %@  ·  終了点でBを押してください。";
+"invalidB" = "BはAの0.1秒以上後に設定してください。";
+
+/* Equalizer */
+"equalizer" = "イコライザ";
+"eqTitle" = "12バンドイコライザ";
+"eqEnable" = "イコライザを有効にする";
+"eqPreamp" = "プリアンプ";
+"eqPreset" = "プリセット";
+"eqCustom" = "カスタム";
+"eqFlat" = "フラット";
+"eqBass" = "低音を強調";
+"eqTreble" = "高音を強調";
+"eqVoice" = "ボーカル";
+"eqRock" = "ロック";
+"eqAcoustic" = "アコースティック";
+"eqNight" = "ナイト";
+"eqReset" = "リセット";
+"eqHint" = "⇧ ドラッグで複数のバンドを調整 · ダブルクリックで個別にリセット";
+"eqSave" = "プリセットを保存";
+"eqName" = "プリセット名";
+"eqNameTaken" = "この名前はすでに使用されています。";
+"eqDelete" = "プリセットを削除";
+"eqDeleteDetail" = "「%@」を削除しますか？現在の音質は変わりません。";
+"eqSaved" = "マイプリセット";
+"save" = "保存";

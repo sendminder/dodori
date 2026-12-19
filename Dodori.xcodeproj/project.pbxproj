@@ -1,0 +1,161 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 77;
+    objects = {
+        731ACFC50000000000000001 = {
+            isa = PBXProject;
+            attributes = { BuildIndependentTargetsInParallel = 1; LastSwiftUpdateCheck = 1620; LastUpgradeCheck = 1620; };
+            buildConfigurationList = 731ACFC50000000000000010;
+            developmentRegion = ko;
+            hasScannedForEncodings = 0;
+            knownRegions = (ko, Base, en, ja, "zh-Hans", "zh-Hant", de, es, fr, "pt-BR");
+            mainGroup = 731ACFC50000000000000002;
+            preferredProjectObjectVersion = 77;
+            productRefGroup = 731ACFC50000000000000003;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (731ACFC50000000000000007 /* Dodori */,);
+        };
+        731ACFC50000000000000002 = {
+            isa = PBXGroup;
+            children = (
+                731ACFC50000000000000004 /* Dodori */,
+                731ACFC50000000000000005 /* Info.plist */,
+                731ACFC50000000000000020 /* LICENSE */,
+                731ACFC50000000000000021 /* THIRD_PARTY_NOTICES.md */,
+                731ACFC50000000000000003 /* Products */,
+            );
+            sourceTree = "<group>";
+        };
+        731ACFC50000000000000003 /* Products */ = {
+            isa = PBXGroup;
+            children = (731ACFC50000000000000006 /* Dodori.app */,);
+            name = Products;
+            sourceTree = "<group>";
+        };
+        731ACFC50000000000000004 /* Dodori */ = {
+            isa = PBXFileSystemSynchronizedRootGroup;
+            path = Dodori;
+            sourceTree = "<group>";
+        };
+        731ACFC50000000000000005 /* Info.plist */ = {
+            isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>";
+        };
+        731ACFC50000000000000006 /* Dodori.app */ = {
+            isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Dodori.app; sourceTree = BUILT_PRODUCTS_DIR;
+        };
+        731ACFC50000000000000020 /* LICENSE */ = {
+            isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>";
+        };
+        731ACFC50000000000000021 /* THIRD_PARTY_NOTICES.md */ = {
+            isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = THIRD_PARTY_NOTICES.md; sourceTree = "<group>";
+        };
+        731ACFC50000000000000022 /* LICENSE in Resources */ = {
+            isa = PBXBuildFile; fileRef = 731ACFC50000000000000020 /* LICENSE */;
+        };
+        731ACFC50000000000000023 /* THIRD_PARTY_NOTICES.md in Resources */ = {
+            isa = PBXBuildFile; fileRef = 731ACFC50000000000000021 /* THIRD_PARTY_NOTICES.md */;
+        };
+        731ACFC50000000000000007 /* Dodori */ = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = 731ACFC50000000000000011;
+            buildPhases = (
+                731ACFC50000000000000008 /* Sources */,
+                731ACFC50000000000000009 /* Frameworks */,
+                731ACFC5000000000000000A /* Resources */,
+            );
+            buildRules = ();
+            dependencies = ();
+            fileSystemSynchronizedGroups = (731ACFC50000000000000004 /* Dodori */,);
+            name = Dodori;
+            packageProductDependencies = ();
+            productName = Dodori;
+            productReference = 731ACFC50000000000000006 /* Dodori.app */;
+            productType = "com.apple.product-type.application";
+        };
+        731ACFC50000000000000008 /* Sources */ = {
+            isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;
+        };
+        731ACFC50000000000000009 /* Frameworks */ = {
+            isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;
+        };
+        731ACFC5000000000000000A /* Resources */ = {
+            isa = PBXResourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+                731ACFC50000000000000022 /* LICENSE in Resources */,
+                731ACFC50000000000000023 /* THIRD_PARTY_NOTICES.md in Resources */,
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+        731ACFC50000000000000010 = {
+            isa = XCConfigurationList;
+            buildConfigurations = (731ACFC50000000000000012 /* Debug */, 731ACFC50000000000000013 /* Release */);
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        731ACFC50000000000000011 = {
+            isa = XCConfigurationList;
+            buildConfigurations = (731ACFC50000000000000014 /* Debug */, 731ACFC50000000000000015 /* Release */);
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        731ACFC50000000000000012 /* Debug */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                CLANG_ENABLE_MODULES = YES;
+                DEBUG_INFORMATION_FORMAT = dwarf;
+                MACOSX_DEPLOYMENT_TARGET = 14.0;
+                ONLY_ACTIVE_ARCH = YES;
+                SDKROOT = macosx;
+                SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+                SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+                SWIFT_VERSION = 5.0;
+            };
+            name = Debug;
+        };
+        731ACFC50000000000000013 /* Release */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                CLANG_ENABLE_MODULES = YES;
+                DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+                MACOSX_DEPLOYMENT_TARGET = 14.0;
+                ONLY_ACTIVE_ARCH = NO;
+                SDKROOT = macosx;
+                SWIFT_COMPILATION_MODE = wholemodule;
+                SWIFT_OPTIMIZATION_LEVEL = "-O";
+                SWIFT_VERSION = 5.0;
+            };
+            name = Release;
+        };
+        731ACFC50000000000000014 /* Debug */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                CODE_SIGN_IDENTITY = "-";
+                CODE_SIGN_STYLE = Manual;
+                ENABLE_HARDENED_RUNTIME = YES;
+                GENERATE_INFOPLIST_FILE = NO;
+                INFOPLIST_FILE = Info.plist;
+                PRODUCT_BUNDLE_IDENTIFIER = local.melo.player;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+            };
+            name = Debug;
+        };
+        731ACFC50000000000000015 /* Release */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                CODE_SIGN_IDENTITY = "-";
+                CODE_SIGN_STYLE = Manual;
+                ENABLE_HARDENED_RUNTIME = YES;
+                GENERATE_INFOPLIST_FILE = NO;
+                INFOPLIST_FILE = Info.plist;
+                PRODUCT_BUNDLE_IDENTIFIER = local.melo.player;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+            };
+            name = Release;
+        };
+    };
+    rootObject = 731ACFC50000000000000001 /* Project object */;
+}

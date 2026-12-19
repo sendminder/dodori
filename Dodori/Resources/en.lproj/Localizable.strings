@@ -1,0 +1,159 @@
+/* General and settings */
+"appName" = "Dodori";
+"settings" = "Settings";
+"language" = "App language";
+"systemLanguage" = "System default";
+"languageHint" = "Language changes take effect immediately.";
+"playback" = "Playback";
+"resumePosition" = "Remember playback position on launch";
+"autoPlay" = "Play automatically when adding to an empty library";
+"seekInterval" = "Skip interval";
+"seconds" = "%@ seconds";
+"close" = "Close";
+"cancel" = "Cancel";
+"create" = "Create";
+"rename" = "Rename";
+"delete" = "Delete";
+"remove" = "Remove";
+"add" = "Add";
+
+/* Library and search */
+"library" = "Library";
+"allMusic" = "All Music";
+"favorites" = "Favorites";
+"playlists" = "Playlists";
+"newPlaylist" = "New Playlist";
+"search" = "Search";
+"clearSearch" = "Clear Search";
+"searchResults" = "Results · %@";
+"noResults" = "No matches found";
+"searchHint" = "Search by song title, artist, or album.";
+"emptyFavorites" = "Save your favorite songs";
+"favoritesHint" = "Click the heart next to a song to add it here.";
+"showAll" = "View All Music";
+"dropMusic" = "Drop your music here";
+"dropMusicHint" = "Drag in audio files or folders, or choose them from your Mac.";
+"emptyPlaylist" = "Add songs to this playlist";
+"playlistHint" = "Drop files here or drag songs from your library onto this playlist.";
+"addMusic" = "Add Music";
+"oneSong" = "%@ song";
+"manySongs" = "%@ songs";
+"durationHM" = "%@ hr %@ min";
+"durationMS" = "%@ min %@ sec";
+"durationS" = "%@ sec";
+
+/* Songs and playlists */
+"title" = "Title";
+"artist" = "Artist";
+"album" = "Album";
+"unknownArtist" = "Unknown Artist";
+"songMenu" = "Song Options";
+"managePlaylist" = "Manage Playlist";
+"addToPlaylist" = "Add to Playlist";
+"addFavorite" = "Add to Favorites";
+"removeFavorite" = "Remove from Favorites";
+"moveTop" = "Move to Top";
+"moveBottom" = "Move to Bottom";
+"showInFinder" = "Show in Finder";
+"relinkFile" = "Relink File";
+"removeFromLibrary" = "Remove from Library";
+"removeFromPlaylist" = "Remove from Playlist";
+"renamePlaylist" = "Rename Playlist";
+"deletePlaylist" = "Delete Playlist";
+"playlistName" = "Playlist name";
+"nameTaken" = "A playlist with this name already exists.";
+"confirmDelete" = "Delete this playlist?";
+"deleteDetails" = "Only “%@” will be deleted. Your library and original files will stay intact.";
+"confirmRemove" = "Remove %@ from your library?";
+"removeDetails" = "This also removes the selection from Favorites and all playlists. The original files stay on your Mac.";
+
+/* Playback */
+"play" = "Play";
+"pause" = "Pause";
+"playList" = "Play List";
+"previous" = "Previous Song";
+"next" = "Next Song";
+"shuffle" = "Shuffle";
+"repeatMenu" = "Repeat";
+"cycleRepeat" = "Change Repeat Mode";
+"repeatOff" = "Repeat Off";
+"repeatAll" = "Repeat All";
+"repeatOne" = "Repeat One";
+"loop" = "A–B Loop";
+"markA" = "Set Start Point A";
+"markB" = "Set End Point B";
+"clearLoop" = "Clear A–B Loop";
+"showCurrent" = "Show Current Song";
+"noSong" = "Nothing playing";
+"position" = "Playback position";
+"volume" = "Volume";
+"mute" = "Mute";
+"unmute" = "Unmute";
+
+/* Shortcuts */
+"shortcuts" = "Shortcuts";
+"keyboardShortcuts" = "Keyboard Shortcuts";
+"addFileOrFolder" = "Add files or folders";
+"playSelection" = "Play selected song";
+"removeSelection" = "Remove from list";
+"playPause" = "Play / Pause";
+"previousNext" = "Previous / Next song";
+"seekShortcut" = "Skip back / forward %@";
+"adjustVolume" = "Adjust volume";
+"repeatShortcut" = "Repeat off → All → One";
+"loopShortcut" = "Loop start / end";
+"waveformShortcut" = "Select a loop on the waveform";
+"shiftDrag" = "⇧ Drag";
+
+/* Import, status and error messages */
+"libraryBackup" = "The library couldn’t be read. A backup was saved.";
+"saveDisabled" = "The library couldn’t be read. Saving is disabled for this session.";
+"saveFailed" = "Couldn’t save the library. %@";
+"addedTo" = "Added %1$@ to “%2$@”.";
+"alreadyAdded" = "Already in this list.";
+"chooseFiles" = "Choose audio files or folders.";
+"scanning" = "Looking for audio files…";
+"importing" = "Adding music  %@ / %@";
+"stopImport" = "Stop Import";
+"partialImport" = "Added %@ · Unreadable files: %@";
+"noFiles" = "No supported audio files found.";
+"imported" = "Added %@.";
+"dropFailed" = "Can’t read the file location.";
+"locateFile" = "Locate the file for “%@”.";
+"relink" = "Relink";
+"unreadableFile" = "Can’t read this file.";
+"linkedElsewhere" = "Another song already uses this file.";
+"relinked" = "Audio file relinked.";
+
+/* Playback messages */
+"deviceChanged" = "Playback paused because the audio output changed.";
+"noDevice" = "No audio output device is available.";
+"cantPlay" = "Can’t read “%@”. Use Relink File in the song menu.";
+"audioFailed" = "Can’t start playback. Check the audio output device.";
+"invalidA" = "Set A at least 0.1 seconds before the end.";
+"pointA" = "A  %@  ·  Press B at the end of the loop.";
+"invalidB" = "Set B at least 0.1 seconds after A.";
+
+/* Equalizer */
+"equalizer" = "Equalizer";
+"eqTitle" = "12-Band Equalizer";
+"eqEnable" = "Enable equalizer";
+"eqPreamp" = "Preamp";
+"eqPreset" = "Preset";
+"eqCustom" = "Custom";
+"eqFlat" = "Flat";
+"eqBass" = "Bass Boost";
+"eqTreble" = "Treble Boost";
+"eqVoice" = "Vocals";
+"eqRock" = "Rock";
+"eqAcoustic" = "Acoustic";
+"eqNight" = "Late Night";
+"eqReset" = "Reset";
+"eqHint" = "Shift-drag across bands · Double-click a band to reset it";
+"eqSave" = "Save Preset";
+"eqName" = "Preset name";
+"eqNameTaken" = "This preset name is already in use.";
+"eqDelete" = "Delete Preset";
+"eqDeleteDetail" = "Delete “%@”? The current sound will stay the same.";
+"eqSaved" = "My Presets";
+"save" = "Save";

@@ -1,0 +1,159 @@
+/* General and settings */
+"appName" = "Dodori";
+"settings" = "Réglages";
+"language" = "Langue de l’app";
+"systemLanguage" = "Langue du système";
+"languageHint" = "Le changement de langue est immédiat.";
+"playback" = "Lecture";
+"resumePosition" = "Mémoriser la position de lecture";
+"autoPlay" = "Lire les morceaux ajoutés à une bibliothèque vide";
+"seekInterval" = "Intervalle de saut";
+"seconds" = "%@ secondes";
+"close" = "Fermer";
+"cancel" = "Annuler";
+"create" = "Créer";
+"rename" = "Renommer";
+"delete" = "Supprimer";
+"remove" = "Retirer";
+"add" = "Ajouter";
+
+/* Library and search */
+"library" = "Bibliothèque";
+"allMusic" = "Tous les morceaux";
+"favorites" = "Favoris";
+"playlists" = "Playlists";
+"newPlaylist" = "Nouvelle playlist";
+"search" = "Rechercher";
+"clearSearch" = "Effacer la recherche";
+"searchResults" = "Résultats · %@";
+"noResults" = "Aucun résultat";
+"searchHint" = "Recherchez un titre, un artiste ou un album.";
+"emptyFavorites" = "Gardez vos morceaux préférés";
+"favoritesHint" = "Cliquez sur le cœur à côté d’un morceau pour l’ajouter ici.";
+"showAll" = "Voir tous les morceaux";
+"dropMusic" = "Déposez votre musique ici";
+"dropMusicHint" = "Glissez des fichiers audio ou des dossiers ici, ou choisissez-les sur votre Mac.";
+"emptyPlaylist" = "Ajoutez des morceaux à cette playlist";
+"playlistHint" = "Déposez des fichiers ici ou faites glisser des morceaux depuis la bibliothèque.";
+"addMusic" = "Ajouter de la musique";
+"oneSong" = "%@ morceau";
+"manySongs" = "%@ morceaux";
+"durationHM" = "%@ h %@ min";
+"durationMS" = "%@ min %@ s";
+"durationS" = "%@ s";
+
+/* Songs and playlists */
+"title" = "Titre";
+"artist" = "Artiste";
+"album" = "Album";
+"unknownArtist" = "Artiste inconnu";
+"songMenu" = "Options du morceau";
+"managePlaylist" = "Gérer la playlist";
+"addToPlaylist" = "Ajouter à une playlist";
+"addFavorite" = "Ajouter aux favoris";
+"removeFavorite" = "Retirer des favoris";
+"moveTop" = "Placer en premier";
+"moveBottom" = "Placer en dernier";
+"showInFinder" = "Afficher dans le Finder";
+"relinkFile" = "Relier le fichier";
+"removeFromLibrary" = "Retirer de la bibliothèque";
+"removeFromPlaylist" = "Retirer de la playlist";
+"renamePlaylist" = "Renommer la playlist";
+"deletePlaylist" = "Supprimer la playlist";
+"playlistName" = "Nom de la playlist";
+"nameTaken" = "Une playlist porte déjà ce nom.";
+"confirmDelete" = "Supprimer cette playlist ?";
+"deleteDetails" = "Seule la playlist « %@ » sera supprimée. La bibliothèque et les fichiers d’origine seront conservés.";
+"confirmRemove" = "Retirer %@ de la bibliothèque ?";
+"removeDetails" = "La sélection sera aussi retirée des favoris et de toutes les playlists. Les fichiers resteront sur votre Mac.";
+
+/* Playback */
+"play" = "Lire";
+"pause" = "Pause";
+"playList" = "Lire la liste";
+"previous" = "Morceau précédent";
+"next" = "Morceau suivant";
+"shuffle" = "Lecture aléatoire";
+"repeatMenu" = "Répéter";
+"cycleRepeat" = "Changer le mode de répétition";
+"repeatOff" = "Répétition désactivée";
+"repeatAll" = "Tout répéter";
+"repeatOne" = "Répéter le morceau";
+"loop" = "Boucle A–B";
+"markA" = "Définir le début A";
+"markB" = "Définir la fin B";
+"clearLoop" = "Désactiver la boucle A–B";
+"showCurrent" = "Afficher le morceau actuel";
+"noSong" = "Aucune lecture en cours";
+"position" = "Position de lecture";
+"volume" = "Volume";
+"mute" = "Couper le son";
+"unmute" = "Rétablir le son";
+
+/* Shortcuts */
+"shortcuts" = "Raccourcis";
+"keyboardShortcuts" = "Raccourcis clavier";
+"addFileOrFolder" = "Ajouter des fichiers ou des dossiers";
+"playSelection" = "Lire le morceau sélectionné";
+"removeSelection" = "Retirer de la liste";
+"playPause" = "Lecture / Pause";
+"previousNext" = "Morceau précédent / suivant";
+"seekShortcut" = "Reculer / avancer de %@";
+"adjustVolume" = "Régler le volume";
+"repeatShortcut" = "Répétition désactivée → Tout → Un titre";
+"loopShortcut" = "Début / fin de boucle";
+"waveformShortcut" = "Sélectionner une boucle sur la forme d’onde";
+"shiftDrag" = "⇧ Glisser";
+
+/* Import, status and error messages */
+"libraryBackup" = "Lecture de la bibliothèque impossible. Une sauvegarde a été créée.";
+"saveDisabled" = "Bibliothèque illisible. Les modifications de cette session ne seront pas enregistrées.";
+"saveFailed" = "Impossible d’enregistrer la bibliothèque. %@";
+"addedTo" = "Ajout à « %2$@ » · %1$@";
+"alreadyAdded" = "Déjà dans cette liste.";
+"chooseFiles" = "Sélectionnez des fichiers audio ou des dossiers.";
+"scanning" = "Recherche de fichiers audio…";
+"importing" = "Ajout de musique  %@ / %@";
+"stopImport" = "Arrêter l’importation";
+"partialImport" = "Ajout de %@ · Fichiers illisibles : %@";
+"noFiles" = "Aucun fichier audio compatible trouvé.";
+"imported" = "Ajout de %@";
+"dropFailed" = "Impossible de lire l’emplacement du fichier.";
+"locateFile" = "Localisez le fichier de « %@ ».";
+"relink" = "Relier";
+"unreadableFile" = "Impossible de lire ce fichier.";
+"linkedElsewhere" = "Un autre morceau utilise déjà ce fichier.";
+"relinked" = "Fichier audio relié.";
+
+/* Playback messages */
+"deviceChanged" = "Lecture suspendue suite au changement de sortie audio.";
+"noDevice" = "Aucune sortie audio disponible.";
+"cantPlay" = "Impossible de lire « %@ ». Reliez le fichier dans le menu du morceau.";
+"audioFailed" = "Lecture impossible. Vérifiez la sortie audio.";
+"invalidA" = "Placez A au moins 0,1 seconde avant la fin.";
+"pointA" = "A  %@  ·  Appuyez sur B à la fin de la boucle.";
+"invalidB" = "Placez B au moins 0,1 seconde après A.";
+
+/* Equalizer */
+"equalizer" = "Égaliseur";
+"eqTitle" = "Égaliseur 12 bandes";
+"eqEnable" = "Activer l’égaliseur";
+"eqPreamp" = "Préampli";
+"eqPreset" = "Préréglage";
+"eqCustom" = "Personnalisé";
+"eqFlat" = "Neutre";
+"eqBass" = "Graves renforcés";
+"eqTreble" = "Aigus renforcés";
+"eqVoice" = "Voix";
+"eqRock" = "Rock";
+"eqAcoustic" = "Acoustique";
+"eqNight" = "Écoute nocturne";
+"eqReset" = "Réinitialiser";
+"eqHint" = "⇧ et glisser pour régler plusieurs bandes · Double-clic pour réinitialiser une bande";
+"eqSave" = "Enregistrer un préréglage";
+"eqName" = "Nom du préréglage";
+"eqNameTaken" = "Ce nom de préréglage est déjà utilisé.";
+"eqDelete" = "Supprimer un préréglage";
+"eqDeleteDetail" = "Supprimer « %@ » ? Le son actuel restera inchangé.";
+"eqSaved" = "Mes préréglages";
+"save" = "Enregistrer";

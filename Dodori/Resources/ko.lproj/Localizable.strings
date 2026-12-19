@@ -1,0 +1,159 @@
+/* General and settings */
+"appName" = "도돌이";
+"settings" = "환경설정";
+"language" = "앱 언어";
+"systemLanguage" = "시스템 설정 따르기";
+"languageHint" = "언어를 선택하면 바로 적용됩니다.";
+"playback" = "재생";
+"resumePosition" = "다시 열 때 마지막 재생 위치 기억";
+"autoPlay" = "빈 보관함에 음악을 추가하면 바로 재생";
+"seekInterval" = "앞뒤로 이동할 시간";
+"seconds" = "%@초";
+"close" = "닫기";
+"cancel" = "취소";
+"create" = "만들기";
+"rename" = "이름 변경";
+"delete" = "삭제";
+"remove" = "제거";
+"add" = "추가";
+
+/* Library and search */
+"library" = "보관함";
+"allMusic" = "모든 음악";
+"favorites" = "좋아요";
+"playlists" = "플레이리스트";
+"newPlaylist" = "새 플레이리스트";
+"search" = "검색";
+"clearSearch" = "검색 지우기";
+"searchResults" = "검색 결과 %@";
+"noResults" = "검색 결과가 없습니다";
+"searchHint" = "제목, 아티스트 또는 앨범 이름으로 검색하세요.";
+"emptyFavorites" = "좋아하는 음악을 모아보세요";
+"favoritesHint" = "곡 옆의 하트를 누르면 이곳에 추가됩니다.";
+"showAll" = "모든 음악 보기";
+"dropMusic" = "여기에 음악을 놓으세요";
+"dropMusicHint" = "음악 파일이나 폴더를 끌어다 놓거나 직접 선택하세요.";
+"emptyPlaylist" = "플레이리스트에 음악을 추가하세요";
+"playlistHint" = "파일을 놓거나 보관함에서 곡을 이 목록으로 끌어오세요.";
+"addMusic" = "음악 추가";
+"oneSong" = "%@곡";
+"manySongs" = "%@곡";
+"durationHM" = "%@시간 %@분";
+"durationMS" = "%@분 %@초";
+"durationS" = "%@초";
+
+/* Songs and playlists */
+"title" = "제목";
+"artist" = "아티스트";
+"album" = "앨범";
+"unknownArtist" = "알 수 없는 아티스트";
+"songMenu" = "곡 메뉴";
+"managePlaylist" = "플레이리스트 관리";
+"addToPlaylist" = "플레이리스트에 추가";
+"addFavorite" = "좋아요에 추가";
+"removeFavorite" = "좋아요 취소";
+"moveTop" = "맨 위로 이동";
+"moveBottom" = "맨 아래로 이동";
+"showInFinder" = "Finder에서 보기";
+"relinkFile" = "파일 다시 연결";
+"removeFromLibrary" = "보관함에서 제거";
+"removeFromPlaylist" = "플레이리스트에서 제거";
+"renamePlaylist" = "플레이리스트 이름 변경";
+"deletePlaylist" = "플레이리스트 삭제";
+"playlistName" = "플레이리스트 이름";
+"nameTaken" = "같은 이름의 플레이리스트가 있습니다.";
+"confirmDelete" = "플레이리스트를 삭제할까요?";
+"deleteDetails" = "‘%@’ 목록만 삭제됩니다. 보관함과 원본 파일은 그대로 유지됩니다.";
+"confirmRemove" = "보관함에서 %@을 제거할까요?";
+"removeDetails" = "좋아요와 모든 플레이리스트에서도 빠집니다. Mac에 있는 원본 파일은 그대로 유지됩니다.";
+
+/* Playback */
+"play" = "재생";
+"pause" = "일시 정지";
+"playList" = "목록 재생";
+"previous" = "이전 곡";
+"next" = "다음 곡";
+"shuffle" = "임의 재생";
+"repeatMenu" = "반복";
+"cycleRepeat" = "반복 모드 변경";
+"repeatOff" = "반복 끔";
+"repeatAll" = "전체 반복";
+"repeatOne" = "한 곡 반복";
+"loop" = "구간 반복";
+"markA" = "A 시작점 설정";
+"markB" = "B 끝점 설정";
+"clearLoop" = "구간 반복 해제";
+"showCurrent" = "재생 중인 곡 보기";
+"noSong" = "재생 중인 곡 없음";
+"position" = "재생 위치";
+"volume" = "음량";
+"mute" = "음소거";
+"unmute" = "소리 켜기";
+
+/* Shortcuts */
+"shortcuts" = "단축키";
+"keyboardShortcuts" = "키보드 단축키";
+"addFileOrFolder" = "파일 또는 폴더 추가";
+"playSelection" = "선택한 곡 재생";
+"removeSelection" = "목록에서 제거";
+"playPause" = "재생 / 일시 정지";
+"previousNext" = "이전 곡 / 다음 곡";
+"seekShortcut" = "%@ 뒤로 / 앞으로";
+"adjustVolume" = "음량 조절";
+"repeatShortcut" = "반복 끔 → 전체 → 한 곡";
+"loopShortcut" = "구간 시작점 / 끝점";
+"waveformShortcut" = "파형에서 구간 선택";
+"shiftDrag" = "⇧ 드래그";
+
+/* Import, status and error messages */
+"libraryBackup" = "보관함을 읽지 못해 기존 파일을 백업했습니다.";
+"saveDisabled" = "보관함을 읽을 수 없어 이번 세션의 저장을 중지했습니다.";
+"saveFailed" = "보관함을 저장할 수 없습니다. %@";
+"addedTo" = "‘%2$@’에 %1$@을 추가했습니다.";
+"alreadyAdded" = "이미 목록에 있는 곡입니다.";
+"chooseFiles" = "음악 파일이나 폴더를 선택하세요.";
+"scanning" = "음악 파일 찾는 중…";
+"importing" = "음악 추가 중  %@ / %@";
+"stopImport" = "추가 중단";
+"partialImport" = "%@ 추가 · 읽지 못한 파일 %@개";
+"noFiles" = "지원하는 음악 파일을 찾지 못했습니다.";
+"imported" = "%@을 추가했습니다.";
+"dropFailed" = "파일 위치를 읽을 수 없습니다.";
+"locateFile" = "‘%@’의 새 파일 위치를 선택하세요.";
+"relink" = "다시 연결";
+"unreadableFile" = "이 파일을 읽을 수 없습니다.";
+"linkedElsewhere" = "이미 다른 곡에 연결된 파일입니다.";
+"relinked" = "음악 파일을 다시 연결했습니다.";
+
+/* Playback messages */
+"deviceChanged" = "오디오 출력 장치가 변경되어 재생을 일시 정지했습니다.";
+"noDevice" = "오디오 장치를 사용할 수 없습니다.";
+"cantPlay" = "‘%@’을 읽을 수 없습니다. 곡 메뉴에서 파일을 다시 연결하세요.";
+"audioFailed" = "오디오 출력을 시작할 수 없습니다. 출력 장치를 확인하세요.";
+"invalidA" = "곡이 끝나기 최소 0.1초 전에 시작점을 지정하세요.";
+"pointA" = "A  %@  ·  끝점에서 B를 누르세요.";
+"invalidB" = "B 지점은 A보다 0.1초 이상 뒤에 지정하세요.";
+
+/* Equalizer */
+"equalizer" = "이퀄라이저";
+"eqTitle" = "12밴드 이퀄라이저";
+"eqEnable" = "이퀄라이저 사용";
+"eqPreamp" = "프리앰프";
+"eqPreset" = "프리셋";
+"eqCustom" = "직접 조절";
+"eqFlat" = "플랫";
+"eqBass" = "저음 강조";
+"eqTreble" = "고음 강조";
+"eqVoice" = "보컬 강조";
+"eqRock" = "록";
+"eqAcoustic" = "어쿠스틱";
+"eqNight" = "야간 감상";
+"eqReset" = "초기화";
+"eqHint" = "⇧ 드래그로 여러 밴드 조절 · 더블클릭으로 한 밴드 초기화";
+"eqSave" = "프리셋 저장";
+"eqName" = "프리셋 이름";
+"eqNameTaken" = "같은 이름의 프리셋이 있습니다.";
+"eqDelete" = "프리셋 삭제";
+"eqDeleteDetail" = "‘%@’ 프리셋을 삭제할까요? 현재 소리는 그대로 유지됩니다.";
+"eqSaved" = "내 프리셋";
+"save" = "저장";

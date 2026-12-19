@@ -1,0 +1,51 @@
+# macOS
+.DS_Store
+.AppleDouble
+._*
+.Spotlight-V100
+.Trashes
+
+# Xcode and Swift build products
+.build/
+build/
+DerivedData/
+.swiftpm/
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+*.xcresult
+*.xcarchive
+*.dSYM/
+*.dSYM.zip
+*.app/
+*.ipa
+
+# Local releases, signing credentials and environment files
+/dist/
+*.dmg
+*.pkg
+*.p12
+*.p8
+*.mobileprovision
+*.provisionprofile
+.env
+.env.*
+!.env.example
+
+# Local playback data, recordings and test artifacts
+Library.json
+Library.*.json
+*.log
+*.mp3
+*.m4a
+*.m4b
+*.m4r
+*.aac
+*.wav
+*.wave
+*.aif
+*.aiff
+*.aifc
+*.caf
+*.flac

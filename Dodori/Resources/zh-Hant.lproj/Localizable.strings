@@ -1,0 +1,159 @@
+/* General and settings */
+"appName" = "Dodori";
+"settings" = "設定";
+"language" = "App 語言";
+"systemLanguage" = "跟隨系統";
+"languageHint" = "選取後立即套用。";
+"playback" = "播放";
+"resumePosition" = "啟動時回到上次播放位置";
+"autoPlay" = "加入音樂到空白資料庫時自動播放";
+"seekInterval" = "快轉和倒轉間隔";
+"seconds" = "%@ 秒";
+"close" = "關閉";
+"cancel" = "取消";
+"create" = "建立";
+"rename" = "重新命名";
+"delete" = "刪除";
+"remove" = "移除";
+"add" = "加入";
+
+/* Library and search */
+"library" = "資料庫";
+"allMusic" = "所有音樂";
+"favorites" = "喜好項目";
+"playlists" = "播放列表";
+"newPlaylist" = "新增播放列表";
+"search" = "搜尋";
+"clearSearch" = "清除搜尋";
+"searchResults" = "搜尋結果 · %@";
+"noResults" = "找不到符合的結果";
+"searchHint" = "請依歌曲名稱、藝人或專輯搜尋。";
+"emptyFavorites" = "收藏喜愛的音樂";
+"favoritesHint" = "按一下歌曲旁的愛心，即可將歌曲加入這裡。";
+"showAll" = "顯示所有音樂";
+"dropMusic" = "將音樂拖放至此";
+"dropMusicHint" = "拖入音樂檔案或檔案夾，也可以從 Mac 選取。";
+"emptyPlaylist" = "將歌曲加入播放列表";
+"playlistHint" = "拖入檔案，或將資料庫中的歌曲拖到此播放列表。";
+"addMusic" = "加入音樂";
+"oneSong" = "%@ 首歌曲";
+"manySongs" = "%@ 首歌曲";
+"durationHM" = "%@ 小時 %@ 分鐘";
+"durationMS" = "%@ 分 %@ 秒";
+"durationS" = "%@ 秒";
+
+/* Songs and playlists */
+"title" = "歌曲名稱";
+"artist" = "藝人";
+"album" = "專輯";
+"unknownArtist" = "未知的藝人";
+"songMenu" = "歌曲選項";
+"managePlaylist" = "管理播放列表";
+"addToPlaylist" = "加入播放列表";
+"addFavorite" = "加入喜好項目";
+"removeFavorite" = "從喜好項目移除";
+"moveTop" = "移至最上方";
+"moveBottom" = "移至最下方";
+"showInFinder" = "在 Finder 中顯示";
+"relinkFile" = "重新連結檔案";
+"removeFromLibrary" = "從資料庫移除";
+"removeFromPlaylist" = "從播放列表移除";
+"renamePlaylist" = "重新命名播放列表";
+"deletePlaylist" = "刪除播放列表";
+"playlistName" = "播放列表名稱";
+"nameTaken" = "已有同名的播放列表。";
+"confirmDelete" = "要刪除此播放列表嗎？";
+"deleteDetails" = "只會刪除「%@」。資料庫與原始檔案都會保留。";
+"confirmRemove" = "要從資料庫移除 %@ 嗎？";
+"removeDetails" = "所選歌曲也會從喜好項目和所有播放列表移除。Mac 上的原始檔案會保留。";
+
+/* Playback */
+"play" = "播放";
+"pause" = "暫停";
+"playList" = "播放列表中的歌曲";
+"previous" = "上一首";
+"next" = "下一首";
+"shuffle" = "隨機播放";
+"repeatMenu" = "重複播放";
+"cycleRepeat" = "切換重複模式";
+"repeatOff" = "關閉重複";
+"repeatAll" = "重複全部";
+"repeatOne" = "重複單曲";
+"loop" = "區間循環";
+"markA" = "設定起點 A";
+"markB" = "設定終點 B";
+"clearLoop" = "取消區間循環";
+"showCurrent" = "顯示目前歌曲";
+"noSong" = "未在播放";
+"position" = "播放位置";
+"volume" = "音量";
+"mute" = "靜音";
+"unmute" = "取消靜音";
+
+/* Shortcuts */
+"shortcuts" = "快速鍵";
+"keyboardShortcuts" = "鍵盤快速鍵";
+"addFileOrFolder" = "加入檔案或檔案夾";
+"playSelection" = "播放所選歌曲";
+"removeSelection" = "從列表移除";
+"playPause" = "播放 / 暫停";
+"previousNext" = "上一首 / 下一首";
+"seekShortcut" = "倒轉 / 快轉 %@";
+"adjustVolume" = "調整音量";
+"repeatShortcut" = "關閉重複 → 全部 → 單曲";
+"loopShortcut" = "區間起點 / 終點";
+"waveformShortcut" = "在波形上選取循環區間";
+"shiftDrag" = "⇧ 拖移";
+
+/* Import, status and error messages */
+"libraryBackup" = "無法讀取資料庫，已備份原始檔案。";
+"saveDisabled" = "無法讀取資料庫，這次使用期間將不會儲存變更。";
+"saveFailed" = "無法儲存資料庫。%@";
+"addedTo" = "已將 %1$@ 加入「%2$@」。";
+"alreadyAdded" = "歌曲已在列表中。";
+"chooseFiles" = "請選取音樂檔案或檔案夾。";
+"scanning" = "正在尋找音樂檔案…";
+"importing" = "正在加入音樂  %@ / %@";
+"stopImport" = "停止加入";
+"partialImport" = "已加入 %@ · 無法讀取的檔案 %@ 個";
+"noFiles" = "找不到支援的音樂檔案。";
+"imported" = "已加入 %@。";
+"dropFailed" = "無法讀取檔案位置。";
+"locateFile" = "請選取「%@」的新檔案位置。";
+"relink" = "重新連結";
+"unreadableFile" = "無法讀取此檔案。";
+"linkedElsewhere" = "此檔案已連結到其他歌曲。";
+"relinked" = "已重新連結音樂檔案。";
+
+/* Playback messages */
+"deviceChanged" = "音訊輸出裝置已變更，播放已暫停。";
+"noDevice" = "無法使用音訊輸出裝置。";
+"cantPlay" = "無法讀取「%@」。請在歌曲選單中重新連結檔案。";
+"audioFailed" = "無法開始播放。請檢查音訊輸出裝置。";
+"invalidA" = "請在歌曲結束至少 0.1 秒前設定 A 點。";
+"pointA" = "A  %@  ·  在終點按 B。";
+"invalidB" = "B 點至少須在 A 點之後 0.1 秒。";
+
+/* Equalizer */
+"equalizer" = "等化器";
+"eqTitle" = "12 段等化器";
+"eqEnable" = "啟用等化器";
+"eqPreamp" = "前級增益";
+"eqPreset" = "預設組";
+"eqCustom" = "自訂";
+"eqFlat" = "平坦";
+"eqBass" = "增強低音";
+"eqTreble" = "增強高音";
+"eqVoice" = "人聲增強";
+"eqRock" = "搖滾";
+"eqAcoustic" = "原音";
+"eqNight" = "深夜";
+"eqReset" = "重置";
+"eqHint" = "按住 ⇧ 拖移以調整多個頻段 · 按兩下重置單一頻段";
+"eqSave" = "儲存預設組";
+"eqName" = "預設組名稱";
+"eqNameTaken" = "此預設組名稱已被使用。";
+"eqDelete" = "刪除預設組";
+"eqDeleteDetail" = "要刪除「%@」嗎？目前的音效將維持不變。";
+"eqSaved" = "我的預設組";
+"save" = "儲存";
